@@ -1,0 +1,45 @@
+body { 
+    font-family: Arial; 
+    margin: 0; 
+    padding: 0; 
+    line-height: 1.6; 
+}
+
+header { 
+    background: green;
+    padding: 1rem; 
+    text-align: center; 
+}
+
+nav { 
+    background: gray; 
+    padding: 10px; 
+    text-align: center; 
+}
+
+nav a { 
+    color: white; 
+    margin: 0 15px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+nav a:hover { 
+    color: blue; 
+}
+
+.container { 
+    padding: 20px; 
+    max-width: 900px; 
+    margin: auto; 
+}
+
+footer { 
+    background: blue; 
+    color: white; 
+    text-align: center; 
+    padding: 10px; 
+    position: fixed; 
+    bottom: 0; 
+    width: 100%; 
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Projects</title>
+    <link rel="stylesheet" href="style.css">
+	  <style>
+        body {
+            background-color: WhiteSmoke; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* ዋናው ካርድ */
+        .receipt-card {
+            background-color: white;
+            width: 350px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background-color: ForestGreen; 
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .header h2 { margin: 5px 0; font-size: 18px; }
+        .header p { margin: 0; font-size: 14px; opacity: 0.9; }
+
+        .content {
+            padding: 20px;
+            color: Black; 
+            text-align: center; 
+        }
+
+        .message-box {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: left; 
+        }
+
+        .highlight { font-weight: bold; }
+
+        /* QR Code መሃል ላይ እንዲሆን */
+        #qrcode-box {
+            display: flex;
+            justify-content: center;
+            margin: 20px 0;
+        }
+
+        .btn-view {
+            background-color: GoldenRod;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 10px;
+        }
+
+        /* የባንኩ አርማ (Footer) 
+        .footer {
+            border-top: 1px solid LightGray; 
+            padding: 15px;
+            display: flex;
+            flex-direction: column; 
+            align-items: center;
+            background-color: GhostWhite;
+        }
+
+        .footer img {
+            width: 35px;
+            height: auto;
+            margin-bottom: 5px;
+        }
+
+        .footer span {
+            font-size: 13px;
+            font-weight: bold;
+            color: DarkSlateGray;
+        }
+        
+        .footer p {
+            font-size: 11px;
+            margin: 5px 0 0 0;
+            color: DimGray;
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+    <header><h1>የሠራኋቸው ሥራዎች</h1></header>
+    <nav>
+        <a href="index.html">Home</a> <a href="about.html">About</a>
+        <a href="skills.html">Skills</a> <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <div class="container">
+        <h2>ፕሮጀክቶች</h2>
+        <h3>1. Bank Receipt UI</h3>
+        <p>HTML እና CSS በመጠቀም የባንክ ደረሰኝ ገጽታ ሠርቻለሁ።</p>
+        <h3>2. Static Multi-page Website</h3>
+        <p>ይህ አሁን የምታዩት ባለ 5 ገጽ ዌብሳይት አንዱ ሥራዬ ነው።</p>
+    </div>
+
+<div class="receipt-card">
+    <div class="header">
+        <div style="font-size: 24px;">✔</div>
+        <h2>Thank You!</h2>
+        <p>Success</p>
+    </div>
+
+    <div class="content">
+        <div class="message-box">
+            <span style="color: Gray; font-weight: bold;">Message</span><br>
+            ETB <span class="highlight">1,000,000.00</span> debited from <span class="highlight">Mr BEZABIH BEKELE</span> 
+            for <span class="highlight">Mr Mesfin Mengesha</span> on 18-April-2026. 
+            Total amount debited ETB <span class="highlight">1,000,151.00</span>
+            <br>
+            Transaction ID: <span class="highlight">EF257238GE8KA</span>.
+            <div style="font-size: 11px; margin-top: 5px; color: DimGray;">
+                with commission of ETB 50.00, 15% VAT of ETB 50.5 and 15% disaster fund of ETB 50.5
+            </div>
+        </div>
+
+        <div id="qrcode-box"></div>
+
+        <button class="btn-view">VIEW RECEIPT</button>
+    </div>
+
+    <div class="footer">
+        <img src="down.jfif" alt="CBE Logo"> 
+        <span>Commercial Bank of Ethiopia</span>
+        <p>The Bank you can always rely on!</p> 
+    </div>
+</div>
+
+<script>
+    new QRCode(document.getElementById("qrcode-box"), {
+        text: "CBE-REF: EF257238GE8KA",
+        width: 120,
+        height: 120,
+        colorDark : "Black",
+        colorLight : "White"
+    });
+</script>
+    <footer>© 2026 BEZAB BEKELE</footer>
+</body>
+</html>
